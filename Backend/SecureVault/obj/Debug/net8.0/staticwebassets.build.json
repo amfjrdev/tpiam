@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "o8CL03jLNVfoL/KQpauCCUHBDDEeHMq+AoznWU+oy8o=",
+  "Source": "SecureVault",
+  "BasePath": "_content/SecureVault",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
